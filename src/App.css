@@ -1,0 +1,16 @@
+/* Main App Container */
+.App {
+  min-height: 100vh;
+}
+
+/* Smooth Scrolling */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Global Overrides */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
